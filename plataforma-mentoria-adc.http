@@ -1,0 +1,6 @@
+@plataforma_mentoria_adc_HostAddress = http://localhost:5077
+
+GET {{plataforma_mentoria_adc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
